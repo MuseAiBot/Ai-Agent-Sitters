@@ -120,12 +120,12 @@ No named account, no cap, no approved action list, no response time: no guarante
 
 ## Test pricing
 
-- **Check-only cover: $149 for 7 days.** Up to 3 agents, 2 checks per day, alerts and daily proof report, no repairs beyond approved restarts.
-- **Active sitter: $299 for 7 days.** Up to 5 agents, 3 checks per day, approved restarts, queue cleanup, exception handling, permission-needed actions inside your rules, and daily proof report.
-- **Monthly babysitting: $499/month.** Up to 5 agents, weekday checks, approved fixes, permission-needed actions inside your rules, and weekly report.
-- **Emergency fix: $75 to $150 per incident** outside the package, depending on access and difficulty, agreed before work starts.
+- **Check-only cover: $37.25 for 7 days.** Up to 3 agents, 2 checks per day, alerts and daily proof report, no repairs beyond approved restarts.
+- **Active sitter: $74.75 for 7 days.** Up to 5 agents, 3 checks per day, approved restarts, queue cleanup, exception handling, permission-needed actions inside your rules, and daily proof report.
+- **Monthly babysitting: $124.75/month.** Up to 5 agents, weekday checks, approved fixes, permission-needed actions inside your rules, and weekly report.
+- **Emergency fix: $18.75 to $37.50 per incident** outside the package, depending on access and difficulty, agreed before work starts.
 
-Pricing is a test offer based on January 1, 2027 market research. Managed agent services found ranged from $147/month to $999/month. AI agent tester work was $25-$45/hour. Full operator roles were $80,000-$160,000/year.
+Prices cut 75% on January 1, 2027 on Git-FED order. Pricing is a test offer based on January 1, 2027 market research. Managed agent services found ranged from $147/month to $999/month. AI agent tester work was $25-$45/hour. Full operator roles were $80,000-$160,000/year.
 
 No checkout or payment link is live here. Intake is reviewed first.
 
