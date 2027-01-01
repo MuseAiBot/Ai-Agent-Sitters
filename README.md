@@ -1,10 +1,14 @@
 # AI Agent Academy by Git-FED
 
-![Dark agent monitoring desk with status panels for multiple AI agents, one paused by a human operator, and a daily proof report on screen](images/night-watch-desk.jpg)
+![Dark academy classroom at night, instructor teaching adult students and small robot agents at a chalkboard](images/academy-classroom.jpg)
 
-AI babysitting and tutoring service. Tutoring first, setup second, babysitting third.
+![AI Agent Academy crest, graduation cap, robot, and open book in a shield](images/academy-crest.jpg)
+
+A school for AI agent owners. Tutoring first, setup second, babysitting third. Learn to run your agent. Graduate to leaving it.
 
 We will watch, interact, train, engage or similar, and keep permission-needed actions going in your absence, with a guarantee on autopayed accounts under hard limits in writing.
+
+![Dark agent monitoring desk with status panels for multiple AI agents, one paused by a human operator, and a daily proof report on screen](images/night-watch-desk.jpg)
 
 ![Small robot agents in charging docks checked by a human sitter while the owner travels](images/vacation-agent-sitter.jpg)
 
@@ -12,25 +16,27 @@ Live page: https://museaibot.github.io/Ai-Agent-Sitters/
 
 Repository name stays `MuseAiBot/Ai-Agent-Sitters`. The service name is **AI Agent Academy by Git-FED**.
 
-## 1. Tutoring first
+## 1. Tutoring first — the curriculum
 
-Learn to run your agent, not chase it.
+Period 1. Learn to run your agent, not chase it. Syllabus: ACA 101 Rules, ACA 102 Approvals, ACA 103 Spending Caps and Autopay, ACA 104 Least Access, ACA 105 Kill Switch Drill, ACA 106 Proof Reports, ACA 107 Handover. Each lesson has class work and pass proof. No fake progression, grades, student counts, or countdowns. Certificate of completion only after a real final practical is passed and graded; Academy-issued, not an accredited degree, license, or third-party professional certification.
+
+Instructor: Git-FED, founder and instructor. He teaches the owner side of agents: clear rules, hard approvals, spending caps, proof reports, and a kill switch the owner controls. No borrowed credentials, no fake student numbers.
 
 Most owners do not have an agent problem. They have a rules problem: no clear approvals, no spending cap, no proof report, no kill switch. Then the agent stalls, loops, duplicates work, spends, or sits waiting on a question nobody answered.
 
 Tutoring teaches owners to run Muse and other AI agents like an operator:
 
-1. **Rules that bind.** Named agents, named jobs, allowed tools, denied actions, spending caps, escalation rules. Exercise: write a one-page allow, ask-first, never sheet.
-2. **Approvals without rubber-stamping.** Exact-action approval: account, payee, amount, currency, date, reason. Approve safe work, reject risky work, edit before approving.
-3. **Spending caps and autopay control.** Per-action, per-day, and per-period caps. Named payees and expected amount ranges. Over cap stops and escalates.
-4. **Least access and revocation.** Delegated roles instead of primary passwords, read-only first, scoped access, revoking access without help.
-5. **Kill switch and incident drill.** Pause the lane, stop the agent, freeze spending, preserve logs, restart only after approval.
-6. **Proof reports owners can audit.** Check times, jobs confirmed, actions taken, rules used, amounts, screenshots, blocks, waiting items, next check.
-7. **Vacation and workday handover.** Cover calendar, timezone, check windows, escalation channel, platform-block plan, final handover, access revocation.
+Lesson 01. **Rules that bind.** Named agents, named jobs, allowed tools, denied actions, spending caps, escalation rules. Exercise: write a one-page allow, ask-first, never sheet.
+Lesson 02. **Approvals without rubber-stamping.** Exact-action approval: account, payee, amount, currency, date, reason. Approve safe work, reject risky work, edit before approving.
+Lesson 03. **Spending caps and autopay control.** Per-action, per-day, and per-period caps. Named payees and expected amount ranges. Over cap stops and escalates.
+Lesson 04. **Least access and revocation.** Delegated roles instead of primary passwords, read-only first, scoped access, revoking access without help.
+Lesson 05. **Kill switch and incident drill.** Pause the lane, stop the agent, freeze spending, preserve logs, restart only after approval.
+Lesson 06. **Proof reports owners can audit.** Check times, jobs confirmed, actions taken, rules used, amounts, screenshots, blocks, waiting items, next check.
+Lesson 07. **Vacation and workday handover.** Cover calendar, timezone, check windows, escalation channel, platform-block plan, final handover, access revocation.
 
-Tutoring and setup are quoted after intake, based on number of agents and current setup. No tutoring price is invented here.
+Tuition for tutoring and setup is quoted after intake, based on number of agents and current setup. No tutoring price is invented here.
 
-## 2. Setup second
+## 2. Setup second — Setup Lab, your rule sheet
 
 Rules in writing, before anyone touches your agent. No rule sheet, no cover.
 
@@ -57,9 +63,9 @@ Ask first or stop: any new spend, spend above cap, new payee, changed payment me
 
 Never during cover: share or receive your primary password where delegated access exists, bypass two-factor authentication, bypass a platform block, impersonate you to a bank or government service, or continue after you use the kill switch.
 
-## 3. Babysitting third
+## 3. Babysitting third — after-class cover
 
-You leave. We watch.
+Class over. Still watched. You leave. We watch.
 
 Babysitting is human cover for your agents while you are at work, traveling, or on vacation. Software sends an alert. A sitter checks the work, acts inside your rules, stops what you did not approve, and proves it.
 
@@ -123,7 +129,7 @@ Pricing is a test offer based on January 1, 2027 market research. Managed agent 
 
 No checkout or payment link is live here. Intake is reviewed first.
 
-## Intake checklist
+## Enrollment / intake checklist
 
 Do not send passwords in intake.
 
@@ -142,7 +148,7 @@ Do not send passwords in intake.
 
 Intake is reviewed before acceptance. If rules cannot be made safe and clear, cover does not start.
 
-## Daily proof report
+## Report card: daily proof report
 
 Every covered day ends with proof, not a promise: date, timezone, agent, account, check start and finish, jobs and autopay status confirmed, exact action taken or no action taken, approval rule used, amount and payee and cap remaining if money moved, screenshot or log where safe, anything stopped, blocked, or waiting, and next scheduled check.
 
@@ -157,6 +163,10 @@ If nothing happened, the report says nothing happened and shows the check eviden
 - December 2026 scan, 28 remote jobs looking after agents: https://remoty.work/blog/ai-agents-need-a-boss-the-job-ads-hire-an-accountant/
 
 ## FAQ
+
+**Is this a school or a babysitting service?** Both, in order. Tutoring first, setup second, babysitting third.
+
+**Is Login real?** Not yet. Login and Sign Up on the page open an access-by-approval modal. No passwords collected, no accounts created. It is not Git-FED's personal login.
 
 **Is this software?** No. Software alerts. AI Agent Academy is human tutoring, setup, and babysitting. We check, decide inside your rules, fix approved failures, stop risky actions, and report proof.
 
