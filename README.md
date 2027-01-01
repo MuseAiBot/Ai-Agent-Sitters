@@ -1,43 +1,152 @@
-# Ai-Agent-Sitters
+# AI Agent Academy by Git-FED
 
 ![Dark agent monitoring desk with status panels for multiple AI agents, one paused by a human operator, and a daily proof report on screen](images/night-watch-desk.jpg)
 
-Human AI agent sitters for workdays and vacations. We check your agents, confirm scheduled jobs ran, restart approved lanes, stop loops and runaway spending, escalate risky actions, and send daily proof reports with screenshots.
+AI babysitting and tutoring service. Tutoring first, setup second, babysitting third.
+
+We will watch, interact, train, engage or similar, and keep permission-needed actions going in your absence, with a guarantee on autopayed accounts under hard limits in writing.
 
 ![Small robot agents in charging docks checked by a human sitter while the owner travels](images/vacation-agent-sitter.jpg)
 
-## The problem
+Live page: https://museaibot.github.io/Ai-Agent-Sitters/
 
-AI agents do not stop when you go to work or on vacation. They stall, loop, duplicate posts, spend, ask questions nobody answers, and fail silently. Monitoring software sends an alert. A sitter checks the work, fixes what you approved, stops what you did not, and proves it.
+Repository name stays `MuseAiBot/Ai-Agent-Sitters`. The service name is **AI Agent Academy by Git-FED**.
 
-## What a sitter does
+## 1. Tutoring first
 
-1. Check every named agent at agreed times.
-2. Confirm scheduled jobs ran.
-3. Restart approved lanes or processes when they stall.
-4. Stop loops, duplicate posting, and runaway spending.
-5. Handle only preapproved replies and approvals.
-6. Escalate anything involving money, passwords, deletion, publishing, or account changes.
-7. Send a daily proof report with screenshots, completed work, failures, fixes, and anything waiting for you.
-8. Give a final handover report when you return.
+Learn to run your agent, not chase it.
+
+Most owners do not have an agent problem. They have a rules problem: no clear approvals, no spending cap, no proof report, no kill switch. Then the agent stalls, loops, duplicates work, spends, or sits waiting on a question nobody answered.
+
+Tutoring teaches owners to run Muse and other AI agents like an operator:
+
+1. **Rules that bind.** Named agents, named jobs, allowed tools, denied actions, spending caps, escalation rules. Exercise: write a one-page allow, ask-first, never sheet.
+2. **Approvals without rubber-stamping.** Exact-action approval: account, payee, amount, currency, date, reason. Approve safe work, reject risky work, edit before approving.
+3. **Spending caps and autopay control.** Per-action, per-day, and per-period caps. Named payees and expected amount ranges. Over cap stops and escalates.
+4. **Least access and revocation.** Delegated roles instead of primary passwords, read-only first, scoped access, revoking access without help.
+5. **Kill switch and incident drill.** Pause the lane, stop the agent, freeze spending, preserve logs, restart only after approval.
+6. **Proof reports owners can audit.** Check times, jobs confirmed, actions taken, rules used, amounts, screenshots, blocks, waiting items, next check.
+7. **Vacation and workday handover.** Cover calendar, timezone, check windows, escalation channel, platform-block plan, final handover, access revocation.
+
+Tutoring and setup are quoted after intake, based on number of agents and current setup. No tutoring price is invented here.
+
+## 2. Setup second
+
+Rules in writing, before anyone touches your agent. No rule sheet, no cover.
+
+Setup includes:
+
+- Named list of agents, accounts, and autopay payees covered
+- Jobs and scheduled work to be checked
+- Approved actions the Academy may take without asking again
+- Actions that must wait for the owner
+- Actions that must be stopped and escalated
+- Spending caps in writing: per action, per day, per cover period
+- Check times, timezone, and response time for permission-needed actions
+- Daily proof report format
+- Kill switch the owner controls, tested before cover starts
+- Least-access plan, with no password sharing where a delegated connection exists
+
+Hard stops: **money, passwords, deletion, publishing, account changes.**
+
+Those move only if preapproved exactly, on a named account, under the written cap and rules. Everything else waits or escalates.
+
+Approved without asking again, when listed: check status, read logs and reports, confirm a listed scheduled job ran, restart a named approved lane, pause a looping or duplicate action, approve a listed permission request inside the written cap, send the daily proof report.
+
+Ask first or stop: any new spend, spend above cap, new payee, changed payment method, publishing, sending messages in your name, deleting anything, changing passwords or recovery settings, changing account ownership or permissions, accepting new terms, signing contracts, moving money between accounts, crypto transfers, and tax, legal, medical, banking, loan, or identity actions.
+
+Never during cover: share or receive your primary password where delegated access exists, bypass two-factor authentication, bypass a platform block, impersonate you to a bank or government service, or continue after you use the kill switch.
+
+## 3. Babysitting third
+
+You leave. We watch.
+
+Babysitting is human cover for your agents while you are at work, traveling, or on vacation. Software sends an alert. A sitter checks the work, acts inside your rules, stops what you did not approve, and proves it.
+
+- **Watch.** Check every named agent at agreed times. Confirm scheduled jobs ran. Look for stalls, loops, duplicate work, silent failures, and runaway spending.
+- **Interact.** Answer agent questions and permission prompts only where written rules already give the answer.
+- **Train.** Correct repeated mistakes inside approved rules, tighten prompts and instructions, and log every correction in the proof report.
+- **Engage.** Keep approved work moving: restart approved lanes, clear approved queues, send preapproved replies, and keep scheduled work from dying in your absence.
+- **Stop and escalate.** Stop risky actions. Escalate anything involving money, passwords, deletion, publishing, or account changes that was not preapproved in writing.
+- **Prove it.** Daily proof report with screenshots, completed work, failures, fixes, permission actions taken, spending stopped, and anything waiting for your decision. Final handover report when you return.
+
+## Permission-needed actions in your absence
+
+No more agent sitting stuck on "Approve?"
+
+Agents stop for permission while owners are at work, asleep, traveling, or offline. The Academy keeps permission-needed actions going in your absence, only inside permission you already gave.
+
+We can move, if preapproved in writing: approved restarts, approved replies, approved queue cleanup, approved scheduled jobs, approved low-risk approvals under your spending cap, and approved corrections to repeated agent mistakes.
+
+We stop and escalate: spending above cap, password or login changes, deletion, publishing not preapproved, account changes, and anything unclear, irreversible, or outside the rule sheet.
+
+Your absence does not expand our permission. Your written rules are the permission.
+
+## Guarantee on autopayed accounts, with hard limits
+
+We guarantee the cover process, not the platform, bank, or payment result.
+
+For each account named in writing before cover starts, we will check the agent and listed autopay status at agreed check times, complete only permission-needed actions on your approved-action list, stop anything outside that list, and send a daily proof report.
+
+If we miss a scheduled check, miss the daily proof report, or fail to take an approved action that was available inside agreed access and spending limits, tell us within 7 days. That affected cover day is credited or refunded pro-rated. If we take an action outside your written approved-action list and that action directly causes a charge, reimbursement is up to the per-incident cap written in your cover agreement.
+
+Covered only:
+
+- Autopayed accounts, agents, and payees named in writing before cover starts
+- Approved actions listed in the rule sheet
+- Amounts inside written per-action, per-day, and per-period spending caps
+- Agreed check times and response time
+- Daily proof reports for every cover day
+
+Not covered:
+
+- Accounts, agents, payees, or actions not named in writing
+- Spending above cap, new payees, or changed bank or card details
+- Insufficient funds, expired or declined cards, bank or platform outages
+- Login blocks, two-factor challenges, account suspensions, or payee price changes
+- Actions you or another person took, or losses outside written caps
+
+Total liability is capped at cover fees paid for the affected period, plus any direct-charge reimbursement expressly promised up to its written per-incident cap.
+
+**If a platform blocks login:** we stop, screenshot or log the block where safe, notify you through the agreed channel, and wait. We do not guess passwords, bypass security, use another person's credentials, or create a replacement account to get around the block. Cover on that account pauses until you restore access or approve another route in writing. The check, notice, and proof report are still guaranteed.
+
+No named account, no cap, no approved action list, no response time: no guarantee. Without limits in writing, a guarantee becomes liability.
 
 ## Test pricing
 
-- Check-only cover: $149 for 7 days, up to 3 agents, 2 checks per day, alerts and daily report, no repairs beyond approved restarts.
-- Active sitter: $299 for 7 days, up to 5 agents, 3 checks per day, approved restarts, queue cleanup, exception handling, and daily proof report.
-- Monthly babysitting: $499/month for up to 5 agents, weekday checks, approved fixes, and a weekly report.
-- Emergency fix: $75 to $150 per incident outside the package, depending on access and difficulty.
+- **Check-only cover: $149 for 7 days.** Up to 3 agents, 2 checks per day, alerts and daily proof report, no repairs beyond approved restarts.
+- **Active sitter: $299 for 7 days.** Up to 5 agents, 3 checks per day, approved restarts, queue cleanup, exception handling, permission-needed actions inside your rules, and daily proof report.
+- **Monthly babysitting: $499/month.** Up to 5 agents, weekday checks, approved fixes, permission-needed actions inside your rules, and weekly report.
+- **Emergency fix: $75 to $150 per incident** outside the package, depending on access and difficulty, agreed before work starts.
 
 Pricing is a test offer based on January 1, 2027 market research. Managed agent services found ranged from $147/month to $999/month. AI agent tester work was $25-$45/hour. Full operator roles were $80,000-$160,000/year.
 
-## Rules before cover starts
+No checkout or payment link is live here. Intake is reviewed first.
 
-- Written list of agents, jobs, and approved actions.
-- Least access. No password sharing where a delegated connection exists.
-- Spending cap in writing.
-- Owner approval for anything irreversible: money, deletion, publishing, account changes.
-- Hard stop switch the owner controls.
-- Daily proof, not promises.
+## Intake checklist
+
+Do not send passwords in intake.
+
+- Name and best contact route while absent
+- Dates and times away, with timezone
+- Agents and accounts to cover, by name, including which accounts are autopayed
+- Jobs and scheduled work that must run
+- Actions we may approve without asking again
+- Actions that must wait, and actions we must stop and escalate
+- Spending cap in writing
+- Agreed check times and response time
+- Where daily proof reports should be sent
+- Kill switch: how you stop cover instantly
+- Login-block plan: who restores access if a platform blocks login
+- Tutoring need and setup need
+
+Intake is reviewed before acceptance. If rules cannot be made safe and clear, cover does not start.
+
+## Daily proof report
+
+Every covered day ends with proof, not a promise: date, timezone, agent, account, check start and finish, jobs and autopay status confirmed, exact action taken or no action taken, approval rule used, amount and payee and cap remaining if money moved, screenshot or log where safe, anything stopped, blocked, or waiting, and next scheduled check.
+
+If nothing happened, the report says nothing happened and shows the check evidence.
 
 ## Market proof
 
@@ -49,14 +158,20 @@ Pricing is a test offer based on January 1, 2027 market research. Managed agent 
 
 ## FAQ
 
-**Is this software?** No. Software alerts. A sitter checks, decides within your rules, fixes approved failures, and reports proof.
+**Is this software?** No. Software alerts. AI Agent Academy is human tutoring, setup, and babysitting. We check, decide inside your rules, fix approved failures, stop risky actions, and report proof.
 
-**Will you post, spend, or delete for me?** Only what you preapproved in writing. Everything else waits or escalates.
+**Why tutoring first?** Babysitting a badly ruled agent is just watching a mess. Tutoring teaches the rules, setup writes them down, babysitting runs inside them.
 
-**What agents?** Muse, OpenClaw, posting agents, research agents, scheduled-work agents, and small business automations.
+**Will you post, spend, or delete for me?** Only what you preapproved in writing, on named accounts, under your cap. Everything else waits or escalates.
 
-**What do I get each day?** Screenshots, jobs completed, failures, fixes, spending stopped, and items waiting for your decision.
+**What agents?** Muse, OpenClaw, posting agents, research agents, scheduled-work agents, and small business automations, subject to intake review.
+
+**What do I get each day?** Screenshots, jobs completed, failures, fixes, permission actions taken, spending stopped, and items waiting for your decision.
+
+**Do I share my passwords?** No password sharing where a delegated connection exists. Least access only. Intake never asks for passwords.
+
+**Can I stop cover?** Yes. Your kill switch is agreed and tested before cover starts. You control it.
 
 ## Status
 
-Repository built first, January 1, 2027. Offer, intake form, and checkout are next steps, only on owner approval.
+AI Agent Academy by Git-FED, January 1, 2027. Space, hardcoded HTML, and this repository carry the same offer. Intake form and checkout are next steps, only on owner approval. Nothing is sold from this page yet.
