@@ -1,4 +1,4 @@
-// AI Agent Academy by Git-FED — example queue only. Nothing here connects to an account.
+// AI Agent Academy by Git-FED — example syllabus only. Nothing here connects to an account.
 const HARD_STOPS = ["money", "passwords", "deletion", "publishing", "account changes"];
 function needsEscalation(action) {
   return HARD_STOPS.some((stop) => String(action).toLowerCase().includes(stop));
@@ -11,8 +11,8 @@ if (typeof document !== "undefined") {
   const toggle = document.getElementById("ownerToggle");
   if (toggle) toggle.addEventListener("click", () => {
     ownerAway = !ownerAway;
-    toggle.textContent = ownerAway ? "Owner: Away — Academy watching" : "Owner: Present";
-    addLog(ownerAway ? "OWNER AWAY. Academy takes the desk inside written rules." : "OWNER PRESENT. Academy hands the desk back.");
+    toggle.textContent = ownerAway ? "After school — Academy watching" : "In class";
+    addLog(ownerAway ? "AFTER SCHOOL. Academy takes the desk inside written rules." : "IN CLASS. Student learns the desk.");
   });
   document.querySelectorAll("[data-scenario]").forEach((button) => {
     button.addEventListener("click", () => {
@@ -46,7 +46,7 @@ if (typeof document !== "undefined") {
   if (yes) yes.addEventListener("click", () => addLog("APPROVED IN WRITING. Permission action handled inside cap and logged in proof report."));
   if (no) no.addEventListener("click", () => addLog("NOT APPROVED. Action held and escalated. Absence does not expand permission."));
   const reset = document.getElementById("resetShift");
-  if (reset) reset.addEventListener("click", () => { if (log) log.textContent = "Shift log reset. Example only. State resets on reload."; });
+  if (reset) reset.addEventListener("click", () => { if (log) log.textContent = "Report card reset. Example only. State resets on reload."; });
   const dialog = document.getElementById("authDialog");
   document.querySelectorAll("[data-auth]").forEach((button) => {
     button.addEventListener("click", () => { if (dialog && dialog.showModal) dialog.showModal(); });
