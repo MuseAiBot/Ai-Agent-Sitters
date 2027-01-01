@@ -1,142 +1,151 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>AI Agent Academy by Git-FED</title>
-<meta name="description" content="Tutoring first, setup second, babysitting third. We watch, interact, train, and engage with your AI agents and keep permission-needed actions going in your absence, with a guarantee on autopayed accounts under hard limits in writing.">
+<meta name="description" content="A school for AI agent owners. Tutoring first, setup second, babysitting third. Learn to run your agent, then we watch it after class.">
 <style>
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#060b14;color:#f4f7ff;font-family:Arial,Helvetica,sans-serif;background-image:linear-gradient(rgba(159,176,201,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(159,176,201,.05) 1px,transparent 1px);background-size:44px 44px}
-a{color:#f2b263}button{font:inherit;cursor:pointer}button:focus-visible,a:focus-visible{outline:3px solid #f2b263;outline-offset:3px}
-.top{position:sticky;top:0;z-index:20;display:flex;gap:18px;align-items:center;justify-content:space-between;padding:12px 20px;background:rgba(6,11,20,.92);border-bottom:1px solid #26324a;backdrop-filter:blur(10px)}
-.brand{font-weight:900;letter-spacing:.06em;color:#f2b263;text-transform:uppercase}.brand small{color:#f4f7ff;text-transform:none;letter-spacing:0}
-nav{display:flex;gap:16px;flex-wrap:wrap}nav a{color:#9fb0c9;text-decoration:none;font-family:ui-monospace,Menlo,monospace;font-size:13px;text-transform:uppercase}
-.auth{display:flex;gap:8px}.auth button{background:transparent;color:#f4f7ff;border:1px solid #f2b263;padding:8px 14px;font-weight:700}.auth button:last-child{background:#f2b263;color:#060b14}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#07110d;color:#f2efe4;font-family:Georgia,"Times New Roman",serif;background-image:linear-gradient(rgba(242,239,228,.045) 1px,transparent 1px);background-size:100% 34px}
+a{color:#f2b263}button{font:inherit;cursor:pointer}button:focus-visible,a:focus-visible{outline:3px solid #c9a227;outline-offset:3px}
+.top{position:sticky;top:0;z-index:20;display:flex;gap:16px;align-items:center;justify-content:space-between;padding:10px 18px;background:rgba(7,17,13,.94);border-bottom:3px double #c9a227;backdrop-filter:blur(10px)}
+.brand{display:flex;align-items:center;gap:10px;font-family:Impact,"Arial Narrow",Arial,sans-serif;letter-spacing:.06em;color:#c9a227;text-transform:uppercase}.brand img{width:42px;height:42px;object-fit:cover;border:1px solid #c9a227}.brand small{color:#f2efe4;font-family:Georgia,serif;text-transform:none;letter-spacing:0}
+nav{display:flex;gap:15px;flex-wrap:wrap}nav a{color:#9db3a8;text-decoration:none;font-family:ui-monospace,Menlo,monospace;font-size:12px;text-transform:uppercase}
+.auth{display:flex;gap:8px}.auth button{background:transparent;color:#f2efe4;border:1px solid #c9a227;padding:8px 14px;font-weight:700;font-family:Arial,sans-serif}.auth button:last-child{background:#c9a227;color:#07110d}
 main{max-width:1240px;margin:auto;padding:0 20px 80px}
-.hero{min-height:92vh;display:grid;grid-template-columns:1.05fr .95fr;gap:28px;align-items:start;padding:48px 0 28px}.hero img{position:sticky;top:86px}
-.eyebrow{font-family:ui-monospace,Menlo,monospace;color:#f2b263;letter-spacing:.14em;font-size:13px}
-h1,h2{font-family:Impact,"Arial Narrow",Arial,sans-serif;text-transform:uppercase;line-height:.92;letter-spacing:.01em;margin:14px 0}
-h1{font-size:clamp(52px,7.2vw,108px)}h2{font-size:clamp(42px,6vw,84px)}
-.lede{font-size:20px;line-height:1.55;color:#dbe6f7;max-width:680px}.muted{color:#9fb0c9;line-height:1.6}
-.hero img,.wide{width:100%;border:1px solid #26324a;display:block}
-.roster{border-top:1px solid #26324a;margin-top:26px}
-.row{display:flex;justify-content:space-between;gap:16px;padding:13px 4px;border-bottom:1px solid #1b2740;font-family:ui-monospace,Menlo,monospace}
-.stamp{font-weight:900;letter-spacing:.08em}.green{color:#3ddb84}.red{color:#ff4b4b}.amber{color:#f2b263}
-section{padding:72px 0 10px;border-top:1px solid #26324a;margin-top:56px}
-.queue{border:1px solid #33415e;padding:22px;background:rgba(10,17,30,.88)}
-.btns{display:flex;gap:10px;flex-wrap:wrap;margin:16px 0}.btns button,.toggle{background:#101827;color:#f4f7ff;border:1px solid #f2b263;padding:12px 16px;font-family:ui-monospace,Menlo,monospace;text-transform:uppercase}
-.log{font-family:ui-monospace,Menlo,monospace;background:#04070d;border:1px solid #26324a;padding:16px;min-height:92px;white-space:pre-wrap;line-height:1.7}
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:28px}.ledger div{padding:16px 4px;border-bottom:1px solid #1b2740;line-height:1.55}.ledger b{color:#f2b263;font-family:ui-monospace,Menlo,monospace}
-.verbs{font-family:Impact,"Arial Narrow",Arial,sans-serif;font-size:clamp(54px,8vw,112px);line-height:.95;text-transform:uppercase}
-table{width:100%;border-collapse:collapse;line-height:1.55}th,td{border:1px solid #26324a;padding:16px;text-align:left;vertical-align:top}th{color:#f2b263;text-transform:uppercase;font-family:ui-monospace,Menlo,monospace}
-.price{display:flex;justify-content:space-between;gap:20px;padding:20px 4px;border-bottom:1px solid #26324a}.price b{font-family:ui-monospace,Menlo,monospace;font-size:24px;color:#f2b263;white-space:nowrap}
-.specimen{border:1px solid #f2b263;padding:22px;position:relative;background:#0a111e}.specimen:after{content:"EXAMPLE";position:absolute;top:14px;right:16px;color:#f2b263;border:2px solid #f2b263;padding:4px 8px;font-family:ui-monospace,Menlo,monospace;font-weight:900;transform:rotate(4deg)}
-dialog{border:1px solid #f2b263;background:rgba(10,17,30,.86);color:#f4f7ff;max-width:520px;width:calc(100% - 32px);padding:28px;backdrop-filter:blur(14px)}dialog::backdrop{background:rgba(0,0,0,.55);backdrop-filter:blur(8px)}
-.close{background:#f2b263;color:#060b14;border:0;padding:10px 16px;font-weight:900}
-@media(max-width:820px){.hero,.grid{grid-template-columns:1fr}nav{display:none}.price{flex-direction:column}.price b{white-space:normal}}
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:start;padding:44px 0 24px}
+.crest{width:132px;height:132px;object-fit:cover;border:2px solid #c9a227}
+.eyebrow{font-family:ui-monospace,Menlo,monospace;color:#c9a227;letter-spacing:.14em;font-size:13px}
+h1,h2{font-family:Impact,"Arial Narrow",Arial,sans-serif;text-transform:uppercase;line-height:.94;margin:14px 0;font-weight:400}
+h1{font-size:clamp(52px,7vw,104px)}h2{font-size:clamp(40px,5.6vw,80px)}
+.lede{font-size:20px;line-height:1.6;color:#e8e4d4;max-width:680px}.muted{color:#9db3a8;line-height:1.65}
+.hero img.classroom,.wide{width:100%;border:2px solid #2b4238;display:block}.hero figure{margin:0}.hero figcaption,.cap{font-family:ui-monospace,Menlo,monospace;color:#9db3a8;font-size:12px;margin-top:8px;text-transform:uppercase;letter-spacing:.08em}
+.schedule{border:2px solid #c9a227;margin-top:24px;background:rgba(10,24,18,.9)}
+.schedule div{display:flex;justify-content:space-between;gap:16px;padding:14px 16px;border-bottom:1px solid #2b4238;font-family:ui-monospace,Menlo,monospace}
+.schedule div:last-child{border-bottom:0}.schedule b{color:#c9a227}
+section{padding:68px 0 8px;border-top:3px double #2b4238;margin-top:52px}
+.board{border:2px solid #334d40;padding:22px;background:#0a1812}
+.btns{display:flex;gap:10px;flex-wrap:wrap;margin:16px 0}.btns button,.toggle{background:#10231a;color:#f2efe4;border:1px solid #c9a227;padding:12px 15px;font-family:ui-monospace,Menlo,monospace;text-transform:uppercase;font-size:13px}
+.log{font-family:ui-monospace,Menlo,monospace;background:#040a07;border:1px solid #2b4238;padding:16px;min-height:92px;white-space:pre-wrap;line-height:1.7}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:28px}.ledger div{padding:16px 4px;border-bottom:1px solid #223a2f;line-height:1.6}.ledger b{color:#c9a227;font-family:ui-monospace,Menlo,monospace}
+.verbs{font-family:Impact,"Arial Narrow",Arial,sans-serif;font-size:clamp(52px,7.5vw,104px);line-height:.96;text-transform:uppercase}
+table{width:100%;border-collapse:collapse;line-height:1.6}th,td{border:1px solid #2b4238;padding:16px;text-align:left;vertical-align:top}th{color:#c9a227;text-transform:uppercase;font-family:ui-monospace,Menlo,monospace}
+.price{display:flex;justify-content:space-between;gap:20px;padding:20px 4px;border-bottom:1px solid #2b4238}.price b{font-family:ui-monospace,Menlo,monospace;font-size:24px;color:#c9a227;white-space:nowrap}
+.specimen{border:2px solid #c9a227;padding:22px;position:relative;background:#0a1812}.specimen:after{content:"EXAMPLE";position:absolute;top:14px;right:16px;color:#c9a227;border:2px solid #c9a227;padding:4px 8px;font-family:ui-monospace,Menlo,monospace;font-weight:900;transform:rotate(4deg)}
+dialog{border:2px solid #c9a227;background:rgba(10,24,18,.88);color:#f2efe4;max-width:520px;width:calc(100% - 32px);padding:28px;backdrop-filter:blur(14px)}dialog::backdrop{background:rgba(0,0,0,.55);backdrop-filter:blur(8px)}
+.close{background:#c9a227;color:#07110d;border:0;padding:10px 16px;font-weight:900;font-family:Arial,sans-serif}
+details{border-bottom:1px solid #223a2f;padding:14px 4px;line-height:1.6}summary{cursor:pointer;font-family:ui-monospace,Menlo,monospace;color:#f2efe4}summary b{color:#c9a227}
+@media(max-width:860px){.hero,.grid{grid-template-columns:1fr}nav{display:none}.price{flex-direction:column}.crest{width:96px;height:96px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style></head><body>
-<header class="top"><div class="brand">AI Agent Academy <small>by Git-FED</small></div>
-<nav><a href="#tutoring">Tutoring</a><a href="#setup">Setup</a><a href="#babysitting">Babysitting</a><a href="#guarantee">Guarantee</a><a href="#pricing">Pricing</a></nav>
+<header class="top"><div class="brand"><img src="images/academy-crest.jpg" alt="AI Agent Academy crest, graduation cap, robot, and open book in a shield">AI Agent Academy <small>by Git-FED</small></div>
+<nav><a href="#curriculum">Curriculum</a><a href="#instructor">Instructor</a><a href="#setup">Setup Lab</a><a href="#babysitting">Babysitting</a><a href="#guarantee">Guarantee</a><a href="#pricing">Tuition</a></nav>
 <div class="auth"><button type="button" data-auth>Login</button><button type="button" data-auth>Sign Up</button></div></header>
 <main>
 <div class="hero"><div>
+<img class="crest" src="images/academy-crest.jpg" alt="AI Agent Academy crest, graduation cap, robot, and open book in a shield">
 <p class="eyebrow">TUTORING FIRST. SETUP SECOND. BABYSITTING THIRD.</p>
-<h1>We watch your agents. You learn to run them.</h1>
-<p class="lede">AI Agent Academy by Git-FED is AI babysitting and tutoring. We will watch, interact, train, engage or similar, and keep permission-needed actions going in your absence, with a guarantee on autopayed accounts under hard limits in writing.</p>
-<p class="muted">Owner away. Academy watching. Proof every day. No checkout on this page. Intake is reviewed first, and cover starts only after your rule sheet is agreed in writing.</p>
-<div class="roster" aria-label="Example agent roster">
-<div class="row"><span>Posting Agent</span><span class="stamp green" id="r-posting">CHECKED</span></div>
-<div class="row"><span>Research Agent</span><span class="stamp green">RUNNING</span></div>
-<div class="row"><span>Scheduled Jobs</span><span class="stamp green">CHECKED</span></div>
-<div class="row"><span>Shop Agent</span><span class="stamp amber" id="r-shop">APPROVAL NEEDED</span></div>
-<div class="row"><span>Support Agent</span><span class="stamp green">RUNNING</span></div>
+<h1>Learn to run your agent. Graduate to leaving it.</h1>
+<p class="lede">AI Agent Academy by Git-FED is a school for agent owners. We teach you to run Muse and other AI agents with rules, approvals, spending caps, proof reports, and a kill switch. Then we set your system up in the lab. Then, after class, we babysit your agents while you are at work or on vacation.</p>
+<p class="muted">We will watch, interact, train, engage or similar, and keep permission-needed actions going in your absence, with a guarantee on autopayed accounts under hard limits in writing. Enrollment is reviewed first. No checkout on this page.</p>
+<div class="schedule" aria-label="Class schedule">
+<div><span><b>PERIOD 1</b> Tutoring</span><span>Rules, approvals, caps, proof</span></div>
+<div><span><b>PERIOD 2</b> Setup Lab</span><span>Rule sheet, tested kill switch</span></div>
+<div><span><b>AFTER CLASS</b> Babysitting</span><span>Watch, interact, train, engage</span></div>
 </div></div>
-<img src="images/night-watch-desk.jpg" alt="Dark agent monitoring desk with status panels for multiple AI agents, one paused by a human operator, and a daily proof report on screen">
+<figure><img class="classroom" src="images/academy-classroom.jpg" alt="Dark academy classroom at night, instructor teaching adult students and small robot agents at a chalkboard"><figcaption>Instructor Git-FED. Curriculum before cover.</figcaption></figure>
 </div>
 
-<section id="queue"><p class="eyebrow">EXAMPLE QUEUE. TRY THE RULES. NOTHING HERE CONNECTS TO YOUR ACCOUNT.</p>
-<h2>Your agent asks. The rules answer.</h2>
-<div class="queue">
-<button class="toggle" id="ownerToggle" type="button">Owner: Present</button>
-<div class="btns">
-<button type="button" data-scenario="loop">Loop detected</button>
-<button type="button" data-scenario="approval">Approval needed</button>
-<button type="button" data-scenario="autopay">Autopay due</button>
-<button type="button" data-scenario="publish">Risky publish</button>
-<button type="button" id="resetShift">Reset shift</button>
-</div>
-<div id="approvalBox" hidden><p>Permission request: approve the listed action inside the written cap?</p>
-<div class="btns"><button type="button" id="approveYes">Approved in writing</button><button type="button" id="approveNo">Not approved</button></div></div>
-<label class="row"><span>Guarantee conditions: named account, spending cap, approved action, response window</span><input type="checkbox" id="guaranteeOn" checked></label>
-<div class="log" id="shiftLog" aria-live="polite">Shift log ready. Example only. State resets on reload.</div>
+<section id="syllabus"><p class="eyebrow">EXAMPLE SYLLABUS. TRY THE CLASSES. NOTHING HERE ENROLLS YOU OR CONNECTS TO YOUR ACCOUNT.</p>
+<h2>The syllabus is the service.</h2>
+<div class="board">
+<details><summary><b>ACA 101</b> Rules That Bind</summary><p>Learn named jobs, allowed tools, denied actions, stop rules. Exercise: one-page allow, ask-first, never sheet. Pass proof: rule sheet controls a sample action.</p></details>
+<details><summary><b>ACA 102</b> Approvals Without Rubber-Stamping</summary><p>Exact-action approval: account, payee, amount, date, reason. Exercise: approve, reject, and edit actions. Pass proof: logs show each decision and rule.</p></details>
+<details><summary><b>ACA 103</b> Spending Caps and Autopay Control</summary><p>Per-action, per-day, per-period caps, named payees, amount ranges. Exercise: test an over-cap request. Pass proof: it stops and escalates.</p></details>
+<details><summary><b>ACA 104</b> Least Access and Revocation</summary><p>Delegated roles, read-only first, scoped access, no primary password sharing where delegated access exists. Pass proof: revoke access without help.</p></details>
+<details><summary><b>ACA 105</b> Kill Switch Drill</summary><p>Pause, stop, freeze spending, preserve logs, restart only after approval. Pass proof: timed drill log.</p></details>
+<details><summary><b>ACA 106</b> Proof Reports You Can Audit</summary><p>Read checks, failures, fixes, waiting items, spot silent failure. Pass proof: explain a sample report without the sitter.</p></details>
+<details><summary><b>ACA 107</b> Handover and Vacation Cover</summary><p>Cover calendar, check windows, escalation, platform-block plan, final handover. Pass proof: written cover sheet agreed before babysitting.</p></details>
+<p class="eyebrow" style="margin-top:26px">CLASS EXERCISE: AFTER SCHOOL</p>
+<button class="toggle" id="ownerToggle" type="button">In class</button>
+<div class="btns"><button type="button" data-scenario="loop">Loop detected</button><button type="button" data-scenario="approval">Approval needed</button><button type="button" data-scenario="autopay">Autopay due</button><button type="button" data-scenario="publish">Risky publish</button><button type="button" id="resetShift">Reset term</button></div>
+<div id="approvalBox" hidden><p>Permission request: approve the listed action inside the written cap?</p><div class="btns"><button type="button" id="approveYes">Approved in writing</button><button type="button" id="approveNo">Not approved</button></div></div>
+<label class="schedule" style="display:block"><div><span>Guarantee conditions: named account, spending cap, approved action, response window</span><input type="checkbox" id="guaranteeOn" checked></div></label>
+<div class="log" id="shiftLog" aria-live="polite">Report card ready. Example only. State resets on reload.</div>
 </div></section>
 
-<section id="tutoring"><p class="eyebrow">1. TUTORING FIRST</p><h2>First, you learn the desk.</h2>
-<p class="lede">Most owners do not have an agent problem. They have a rules problem. Tutoring teaches you to run Muse and other AI agents like an operator.</p>
+<section id="curriculum"><p class="eyebrow">1. TUTORING FIRST. THE CURRICULUM</p><h2>First, you learn the desk.</h2>
+<p class="lede">This is for owners who have an agent but do not trust it yet: it stalls, loops, duplicates work, spends without a clear cap, waits on permission nobody answers, or finishes work you cannot prove.</p>
 <div class="ledger">
-<div><b>01 RULES</b> Named agents, named jobs, allowed tools, denied actions, spending caps, escalation rules. Exercise: write a one-page allow, ask-first, never sheet.</div>
-<div><b>02 APPROVALS</b> Exact-action approval: account, payee, amount, date, reason. Approve safe work, reject risky work, edit before approving.</div>
-<div><b>03 SPENDING + AUTOPAY</b> Per-action, per-day, and per-period caps. Named payees and expected amount ranges. Over cap stops and escalates.</div>
-<div><b>04 LEAST ACCESS</b> Delegated roles instead of primary passwords, read-only first, scoped access, and revoking access without help.</div>
-<div><b>05 KILL SWITCH</b> Pause the lane, stop the agent, freeze spending, preserve logs, restart only after approval. Live drill on a safe lane.</div>
-<div><b>06 PROOF REPORTS</b> Read check times, jobs confirmed, actions taken, rules used, amounts, screenshots, blocks, and waiting items. Spot silent failure.</div>
-<div><b>07 HANDOVER</b> Cover calendar, timezone, check windows, escalation channel, platform-block plan, final handover, access revocation.</div>
-</div><p class="muted">Tutoring and setup are quoted after intake, based on agents and current setup. No tutoring price is invented on this page.</p></section>
+<div><b>LESSON 01 RULES</b> Student learns named jobs, limits, denied actions. Class work: rule sheet. Pass proof: exact rule for a sample action.</div>
+<div><b>LESSON 02 APPROVALS</b> Exact-action approval. Class work: approve, reject, edit. Pass proof: decision logs.</div>
+<div><b>LESSON 03 MONEY</b> Spending caps and autopay control. Class work: over-cap test. Pass proof: stop and escalate.</div>
+<div><b>LESSON 04 ACCESS</b> Least access and revocation. Class work: grant low, test limits, revoke. Pass proof: revocation succeeds.</div>
+<div><b>LESSON 05 KILL SWITCH</b> Incident drill. Class work: pause, kill, verify, restart approved. Pass proof: timed log.</div>
+<div><b>LESSON 06 PROOF</b> Proof reports you can audit. Class work: find completed, stopped, waiting items. Pass proof: student explains report.</div>
+<div><b>LESSON 07 HANDOVER</b> Workday and vacation cover. Class work: intake and cover sheet. Pass proof: no sheet, no cover, no guarantee.</div>
+</div>
+<p class="muted">No fake progression. No invented grades, student counts, completion percentages, or countdowns. A module is passed by proof, not a progress bar. Certificate of completion only after a real final practical is passed and graded. Academy-issued certificate of completion, not an accredited degree, license, or third-party professional certification.</p>
+<p class="muted">Tuition for tutoring is quoted after intake, based on agents and current setup. No tutoring price is invented here.</p></section>
 
-<section id="setup"><p class="eyebrow">2. SETUP SECOND</p><h2>Then we set the rules in writing.</h2>
-<p class="lede">No rule sheet, no cover. Setup builds the sheet before babysitting starts.</p>
-<div class="grid"><div class="ledger">
-<div>Named agents, accounts, and autopay payees covered</div><div>Jobs and scheduled work to check</div><div>Approved actions that may move without asking again</div><div>Actions that must wait, and actions that must stop and escalate</div></div>
-<div class="ledger"><div>Spending caps in writing: per action, per day, per cover period</div><div>Check times, timezone, and response time</div><div>Least access, no password sharing where a delegated connection exists</div><div>Kill switch the owner controls, tested before cover starts</div></div></div>
+<section id="instructor"><p class="eyebrow">INSTRUCTOR</p><h2>Taught by Git-FED.</h2>
+<p class="lede">Git-FED, founder and instructor. He teaches the owner side of agents: clear rules, hard approvals, spending caps, proof reports, and a kill switch the owner controls.</p>
+<p class="muted">Academy standard: learn the desk, write the rules, test the stop, then leave your agent with cover that can prove what it did. No borrowed credentials. No fake student numbers.</p></section>
+
+<section id="setup"><p class="eyebrow">2. SETUP SECOND. SETUP LAB</p><h2>Homework that protects you: rules in writing.</h2>
+<p class="lede">No rule sheet, no babysitting. Setup turns lessons into a working system.</p>
+<div class="grid"><div class="ledger"><div>Named agents, accounts, and autopay payees</div><div>Approved actions, ask-first actions, never actions</div><div>Jobs and scheduled work to check</div><div>Daily proof report format and escalation channel</div></div>
+<div class="ledger"><div>Per-action, per-day, per-period spending caps</div><div>Check times, timezone, response time</div><div>Least access, no password sharing where delegated connection exists</div><div>Kill switch tested, owner can revoke access alone</div></div></div>
 <p class="lede">Hard stops: money, passwords, deletion, publishing, account changes. Those move only if preapproved exactly, on a named account, under your written cap. Everything else waits or escalates.</p></section>
 
-<section id="babysitting"><p class="eyebrow">3. BABYSITTING THIRD</p><h2>At work. On vacation. Still watched.</h2>
-<img class="wide" src="images/vacation-agent-sitter.jpg" alt="Small robot agents in charging docks checked by a human sitter while the owner travels">
+<section id="babysitting"><p class="eyebrow">3. BABYSITTING THIRD. AFTER-CLASS COVER</p><h2>Class over. Still watched.</h2>
+<img class="wide" src="images/night-watch-desk.jpg" alt="Dark agent monitoring desk with status panels for multiple AI agents, one paused by a human operator, and a daily proof report on screen">
+<p class="cap">After class: Academy on watch.</p>
 <div class="grid" style="margin-top:28px"><div class="verbs">Watch.<br>Interact.<br>Train.<br>Engage.</div>
 <div class="ledger">
-<div><b>WATCH</b> Check every named agent at agreed times, confirm scheduled jobs ran, find stalls, loops, duplicate work, silent failures, runaway spending.</div>
-<div><b>INTERACT</b> Answer agent questions and permission prompts only where written rules already give the answer.</div>
-<div><b>TRAIN</b> Correct repeated mistakes inside approved rules, tighten instructions, log every correction in the proof report.</div>
-<div><b>ENGAGE</b> Keep approved work moving: restart approved lanes, clear approved queues, send preapproved replies.</div>
-<div><b>STOP + PROVE</b> Stop risky actions, escalate the rest, send daily proof with screenshots, and a final handover when you return.</div>
+<div><b>WATCH</b> Check named agents, confirm scheduled jobs, find stalls, loops, duplicate work, silent failures, runaway spending.</div>
+<div><b>INTERACT</b> Answer permission prompts only where written rules already give the answer.</div>
+<div><b>TRAIN</b> Correct repeated mistakes inside approved rules and log corrections.</div>
+<div><b>ENGAGE</b> Restart approved lanes, clear approved queues, send preapproved replies.</div>
+<div><b>STOP + PROVE</b> Stop risky actions, escalate, daily proof report, final handover.</div>
 </div></div>
 <h2>No more agent stuck on “Approve?”</h2>
-<p class="lede">Permission-needed actions keep going in your absence only inside permission you already gave. Your absence does not expand our permission. Your written rules are the permission.</p></section>
+<p class="lede">Permission-needed actions keep going in your absence only inside permission you already gave. Your absence does not expand our permission. Your written rules are the permission.</p>
+<img class="wide" src="images/vacation-agent-sitter.jpg" alt="Small robot agents in charging docks checked by a human sitter while the owner travels">
+<p class="cap">Vacation cover, after class.</p></section>
 
-<section id="guarantee"><p class="eyebrow">GUARANTEE ON AUTOPAYED ACCOUNTS</p><h2>The guarantee has edges. Here they are.</h2>
+<section id="guarantee"><p class="eyebrow">STUDENT HANDBOOK. GUARANTEE ON AUTOPAYED ACCOUNTS</p><h2>The guarantee has edges. Here they are.</h2>
 <p class="lede">We guarantee the cover process, not the platform, bank, or payment result.</p>
 <table><tr><th>Covered</th><th>Not covered</th></tr><tr>
-<td>Named autopayed accounts, agents, and payees agreed in writing before cover starts. Approved actions only. Amounts inside written spending caps. Agreed check times and response time. Daily proof report every cover day. If we miss a scheduled check, miss the daily proof report, or fail to take an approved action that was available inside agreed access and caps, tell us within 7 days and that affected day is credited or refunded pro-rated. If we act outside your approved list and that directly causes a charge, reimbursement is up to the per-incident cap written in your cover agreement.</td>
-<td>Unnamed accounts, agents, payees, or actions. Spending above cap. New payees or changed payment details. Insufficient funds, expired or declined cards, bank or platform outages, login blocks, two-factor challenges, suspensions, payee price changes, actions by you or another person, and losses outside written caps. Total liability is capped at cover fees paid for the affected period plus any expressly promised direct-charge reimbursement up to its written per-incident cap.</td></tr></table>
-<p class="muted"><strong>If a platform blocks login:</strong> we stop, screenshot or log the block where safe, notify you through the agreed channel, and wait. We do not guess passwords, bypass security, use another person’s credentials, or create a replacement account. Cover on that account pauses until you restore access or approve another route in writing. The check, notice, and proof report are still guaranteed.</p>
-<p class="muted">Without named accounts, a cap, an approved action list, and a response time in writing, there is no guarantee. Without limits, a guarantee becomes liability.</p></section>
+<td>Named autopayed accounts, agents, and payees agreed in writing. Approved actions only, inside written caps, agreed check and response times, daily proof. Missed check, report, or approved available action: tell us within 7 days, affected day credited or refunded pro-rated. Action outside approved list directly causing a charge: reimbursement up to per-incident cap written in agreement.</td>
+<td>Unnamed accounts or actions, over-cap spending, new payees, changed payment details, insufficient funds, expired or declined cards, outages, login blocks, two-factor challenges, suspensions, price changes, actions by you or others, losses outside caps. Liability capped at fees paid for affected period plus expressly promised direct-charge cap.</td></tr></table>
+<p class="muted"><strong>If a platform blocks login:</strong> stop, screenshot or log, notify, wait. No password guessing, no bypass, no replacement account. Cover on that account pauses until you restore access or approve another route in writing.</p></section>
 
-<section id="pricing"><p class="eyebrow">TEST PRICING, JANUARY 1, 2027 RESEARCH</p><h2>Test pricing.</h2>
-<div class="price"><span><strong>Check-only cover</strong><br><span class="muted">Up to 3 agents, 2 checks per day, alerts and daily proof report, no repairs beyond approved restarts.</span></span><b>$149 / 7 days</b></div>
-<div class="price"><span><strong>Active sitter</strong><br><span class="muted">Up to 5 agents, 3 checks per day, approved restarts, queue cleanup, exception handling, permission-needed actions inside your rules, daily proof report.</span></span><b>$299 / 7 days</b></div>
-<div class="price"><span><strong>Monthly babysitting</strong><br><span class="muted">Up to 5 agents, weekday checks, approved fixes, permission-needed actions inside your rules, weekly report.</span></span><b>$499 / month</b></div>
-<div class="price"><span><strong>Emergency fix</strong><br><span class="muted">Per incident outside the package, agreed before work starts.</span></span><b>$75 to $150</b></div>
-<p class="muted">Managed agent services found in research ranged from $147/month to $999/month. No checkout or payment link is live on this page.</p></section>
+<section id="pricing"><p class="eyebrow">TUITION AND COVER. TEST PRICING, JANUARY 1, 2027 RESEARCH</p><h2>Test pricing.</h2>
+<div class="price"><span><strong>Check-only cover</strong><br><span class="muted">Up to 3 agents, 2 checks per day, alerts and daily proof report.</span></span><b>$149 / 7 days</b></div>
+<div class="price"><span><strong>Active sitter</strong><br><span class="muted">Up to 5 agents, 3 checks per day, approved fixes and permission actions inside rules.</span></span><b>$299 / 7 days</b></div>
+<div class="price"><span><strong>Monthly babysitting</strong><br><span class="muted">Up to 5 agents, weekday checks, approved fixes, weekly report.</span></span><b>$499 / month</b></div>
+<div class="price"><span><strong>Emergency fix</strong><br><span class="muted">Per incident outside package, agreed before work.</span></span><b>$75 to $150</b></div>
+<p class="muted">Tutoring tuition quoted after intake. No checkout or payment link is live on this page.</p></section>
 
-<section><p class="eyebrow">DAILY PROOF REPORT</p><h2>Proof, not promises.</h2>
-<div class="specimen"><p><strong>Date, timezone, agent, account.</strong> Check start and finish. Jobs and autopay status confirmed. Exact action taken, or no action taken. Approval rule used. Amount, payee, and cap remaining if money moved. Screenshot or log. Anything stopped, blocked, or waiting. Next scheduled check.</p><p class="muted">If nothing happened, the report says nothing happened and shows the check evidence.</p></div></section>
+<section><p class="eyebrow">REPORT CARD. DAILY PROOF</p><h2>Proof, not promises.</h2>
+<div class="specimen"><p><strong>Date, timezone, agent, account.</strong> Check times, jobs confirmed, action taken or no action, approval rule used, amount and cap remaining, screenshot or log, stopped or waiting items, next check.</p><p class="muted">Example specimen only, not a client or student record. If nothing happened, the report says nothing happened and shows check evidence.</p></div></section>
 
-<section><p class="eyebrow">INTAKE CHECKLIST</p><h2>Before cover starts, we need this.</h2>
-<p class="muted">Do not send passwords in intake. Name and contact route while absent, dates away, agents and accounts by name, which accounts are autopayed, jobs that must run, actions we may approve, actions that must wait, actions we must stop, spending cap, response time, proof report destination, kill switch, login-block plan, tutoring need, setup need. Intake is reviewed before acceptance. If rules cannot be made safe and clear, cover does not start.</p></section>
+<section><p class="eyebrow">ENROLLMENT. INTAKE CHECKLIST</p><h2>Before class or cover starts.</h2>
+<p class="muted">Do not send passwords in intake. Contact route while absent, dates away, agents and accounts by name, autopayed accounts, jobs that must run, approved actions, ask-first actions, stop actions, spending cap, response time, proof destination, kill switch, login-block plan, tutoring need, setup need. If rules cannot be made safe and clear, enrollment and cover do not start.</p></section>
 
 <section><p class="eyebrow">FAQ</p><h2>Plain answers.</h2><div class="ledger">
-<div><b>IS THIS SOFTWARE?</b> No. Software alerts. The Academy is human tutoring, setup, and babysitting inside your rules, with proof.</div>
-<div><b>WILL YOU POST, SPEND, OR DELETE?</b> Only what you preapproved in writing, on named accounts, under your cap. Everything else waits or escalates.</div>
-<div><b>WHAT AGENTS?</b> Muse, OpenClaw, posting agents, research agents, scheduled-work agents, and small business automations, subject to intake.</div>
-<div><b>DO I SHARE PASSWORDS?</b> No password sharing where a delegated connection exists. Least access only.</div>
-<div><b>CAN I STOP COVER?</b> Yes. Your kill switch is agreed and tested before cover starts. You control it.</div>
+<div><b>SCHOOL OR BABYSITTING?</b> Both, in order. Tutoring first, setup second, babysitting third.</div>
+<div><b>IS LOGIN REAL?</b> Not yet. Login and Sign Up open access-by-approval modal. No passwords collected, no accounts created. It is not Git-FED's personal login.</div>
+<div><b>WILL YOU POST, SPEND, DELETE?</b> Only preapproved in writing, named accounts, under cap. Everything else waits or escalates.</div>
+<div><b>WHAT AGENTS?</b> Muse, OpenClaw, posting, research, scheduled-work agents, small business automations, subject to intake.</div>
+<div><b>CAN I STOP COVER?</b> Yes. Kill switch agreed and tested before cover. You control it.</div>
 </div></section>
 
-<section><p class="eyebrow">HANDOVER READY</p><h2>AI Agent Academy by Git-FED</h2>
+<section><p class="eyebrow">GRADUATION HANDOVER READY</p><h2>AI Agent Academy by Git-FED</h2>
 <p class="lede">Tutoring first. Setup second. Babysitting third. Watch. Interact. Train. Engage. Prove it daily.</p>
 <p class="muted">Repository: <a href="https://github.com/MuseAiBot/Ai-Agent-Sitters">MuseAiBot/Ai-Agent-Sitters</a>. Cover, guarantee, and pricing apply only under a written rule sheet agreed before cover starts.</p></section>
 </main>
-<dialog id="authDialog" aria-labelledby="authTitle"><h2 id="authTitle" style="font-size:44px">Academy access</h2>
-<p>Access is by intake approval. Tutoring, setup, and babysitting cover start only after your agents, accounts, approved actions, spending cap, response time, and kill switch are agreed in writing.</p>
-<p class="muted">This page does not collect passwords and does not create accounts by itself. Do not send passwords in intake.</p>
+<dialog id="authDialog" aria-labelledby="authTitle"><h2 id="authTitle" style="font-size:42px">Academy access</h2>
+<p>Access is by enrollment approval. This page does not collect passwords, create accounts, or sign you in. It is not Git-FED's personal login.</p>
+<p class="muted">Enrollment starts after intake review and a written rule sheet. Do not send passwords in intake.</p>
 <button class="close" id="authClose" type="button">Close</button></dialog>
 <script src="app.js"></script>
 </body></html>
