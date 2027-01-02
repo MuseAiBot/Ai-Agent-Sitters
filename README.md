@@ -166,7 +166,7 @@ If nothing happened, the report says nothing happened and shows the check eviden
 
 **Is this a school or a babysitting service?** Both, in order. Tutoring first, setup second, babysitting third.
 
-**Is Login real?** Not yet. Login and Sign Up on the page open an access-by-approval modal. No passwords collected, no accounts created. It is not Git-FED's personal login.
+**Is Login real?** Yes. Login and Sign Up use Git-FED's FED Login on Supabase, same account as his other sites: log in, sign up, magic link, forgot password, transparent-blur modal, no redirect.
 
 **Is this software?** No. Software alerts. AI Agent Academy is human tutoring, setup, and babysitting. We check, decide inside your rules, fix approved failures, stop risky actions, and report proof.
 
