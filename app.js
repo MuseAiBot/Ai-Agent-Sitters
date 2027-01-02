@@ -47,12 +47,6 @@ if (typeof document !== "undefined") {
   if (no) no.addEventListener("click", () => addLog("NOT APPROVED. Action held and escalated. Absence does not expand permission."));
   const reset = document.getElementById("resetShift");
   if (reset) reset.addEventListener("click", () => { if (log) log.textContent = "Report card reset. Example only. State resets on reload."; });
-  const dialog = document.getElementById("authDialog");
-  document.querySelectorAll("[data-auth]").forEach((button) => {
-    button.addEventListener("click", () => { if (dialog && dialog.showModal) dialog.showModal(); });
-  });
-  const close = document.getElementById("authClose");
-  if (close) close.addEventListener("click", () => { if (dialog) dialog.close(); });
 }
 if (typeof module !== "undefined") {
   module.exports = { HARD_STOPS, needsEscalation };
